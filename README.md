@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/H3l3na">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=570&text=Hello!%20I'm%20Alma" alt="Hello! I&#39;m Alma" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=faf9fa&fontSize=54&height=90&width=570&text=Hello!%20I'm%20Alma" alt="Hello! I&#39;m Alma" />
   </a>
 </p>
 
@@ -47,14 +47,14 @@ Full-stack developer with a Bachelor's in Information Technologies and 5+ years 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=H3l3na&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=H3l3na&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=H3l3na&show_icons=true&theme=tokyonight&title_color=faf9fa&icon_color=faf9fa&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=H3l3na&layout=compact&theme=tokyonight&title_color=faf9fa&icon_color=faf9fa&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=H3l3na&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=H3l3na&bg_color=00000000&color=faf9fa&line=faf9fa&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ### 💭 Dev Quote
